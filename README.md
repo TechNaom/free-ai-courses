@@ -1,5 +1,10 @@
 <div align="center">
 
+<a href="https://github.com/TechNaom"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="44">
+</picture></a>
+
 # Free AI Courses by TechNaom
 
 **Free, hands-on courses for building real AI systems: from your first line of Python to shipping secure, evaluated AI agents in production.**
@@ -84,6 +89,6 @@ No sign-up. No paywall. Every lesson runs in your browser, with self-checking qu
 
 <div align="center">
 
-Built by **Manohar Papasani** at **TechNaom AI R&D Labs**.
+Built by **Manohar Papasani** at **TechNaom AI R&D Lab**.
 
 </div>
